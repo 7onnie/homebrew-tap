@@ -1,9 +1,9 @@
 class Mysides < Formula
   desc "CLI tool for managing the macOS Finder sidebar favorites"
   homepage "https://github.com/7onnie/mysides"
-  url "https://github.com/7onnie/mysides/releases/download/v1.0.1/mysides-1.0.1-universal.tar.gz"
-  sha256 "2fb37f1929c3a4b8e159e8ed21d8c813042ff835209911f9efc1a2cf2992a8c8"
-  version "1.0.1"
+  url "https://github.com/7onnie/mysides/releases/download/v1.0.2/mysides-1.0.2-universal.tar.gz"
+  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  version "1.0.2"
   license "MIT"
 
   depends_on :macos => :ventura
@@ -13,6 +13,6 @@ class Mysides < Formula
   end
 
   test do
-    assert_match "mysides 1.0.1", shell_output("#{bin}/mysides version")
+    assert_match "mysides 1.0.2", shell_output("#{bin}/mysides version")
   end
 end
