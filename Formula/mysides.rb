@@ -2,7 +2,7 @@ class Mysides < Formula
   desc "CLI tool for managing the macOS Finder sidebar favorites"
   homepage "https://github.com/7onnie/mysides"
   url "https://github.com/7onnie/mysides/releases/download/v1.0.2/mysides-1.0.2-universal.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "47972d55ff624fc9378783dd5bb56de2a35324b937a9ac1faa31333e652f9c92"
   version "1.0.2"
   license "MIT"
 
